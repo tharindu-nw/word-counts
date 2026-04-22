@@ -1,0 +1,9 @@
+[package]
+org = "tharinduwe"
+name = "hello_world"
+version = "0.1.0"
+distribution = "2201.13.3"
+title = "Hello World Service"
+
+[build-options]
+sticky = true

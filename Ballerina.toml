@@ -1,0 +1,3 @@
+[workspace]
+title = "Words"
+packages = [ "counting_words", "hello_world" ]

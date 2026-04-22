@@ -1,0 +1,9 @@
+[package]
+org = "tharinduwe"
+name = "counting_words"
+version = "0.1.0"
+distribution = "2201.13.3"
+title = "Counting Words"
+
+[build-options]
+sticky = true
